@@ -1,0 +1,142 @@
+:root {
+            --win-bg: #f0f0f0;
+            --win-blue: #3A6EA5;
+            --win-blue-light: #7EB2DD;
+            --win-sidebar: #A9B8C2;
+            --win-content: #C5CBE3;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--win-bg);
+            overflow: hidden;
+            height: 100vh;
+        }
+
+        .win-grid {
+            background-image: radial-gradient(#888 0.6px, transparent 0.6px);
+            background-size: 4px 4px;
+            background-color: var(--win-bg);
+        }
+
+        /* Relevo 3D Clássico Suave */
+        .win-border-raised {
+            border: 2px solid;
+            border-color: #fff #666 #666 #fff;
+            box-shadow: 1px 1px 0px 0px #000;
+        }
+
+        .win-border-sunken {
+            border: 2px solid;
+            border-color: #666 #fff #fff #666;
+            background-color: white;
+        }
+
+        .win-title-bar {
+            background: linear-gradient(90deg, var(--win-blue), var(--win-blue-light));
+            height: 30px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 8px;
+            color: white;
+            font-size: 12px;
+            font-weight: bold;
+            user-select: none;
+        }
+
+        .win-button {
+            background: #f0f0f0;
+            border: 1px solid #777;
+            box-shadow: inset 1px 1px 0 #fff;
+            padding: 4px 12px;
+            font-size: 13px;
+            font-weight: 600;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .win-button:hover { background: #e5e5e5; }
+        .win-button:active {
+            box-shadow: inset 2px 2px 3px rgba(0,0,0,0.2);
+            background: #ddd;
+        }
+
+        .sidebar-btn {
+            width: 100%;
+            height: 48px;
+            display: flex;
+            align-items: center;
+            padding: 0 16px;
+            gap: 12px;
+            border-bottom: 1px solid #888;
+            transition: all 0.2s;
+            background-color: var(--win-sidebar);
+            font-weight: 600;
+            font-size: 13px;
+            color: #000;
+        }
+
+        .sidebar-btn.active {
+            background-color: var(--win-blue-light);
+            color: #1e3a8a;
+            box-shadow: inset 2px 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .win-input {
+            border: 2px solid;
+            border-color: #666 #ccc #ccc #666;
+            padding: 4px 8px;
+            font-size: 14px;
+            outline: none;
+        }
+
+        .win-input:focus { border-color: #3b82f6; }
+
+        .pending-badge {
+            background-color: #fef3c7;
+            color: #92400e;
+            border: 1px solid #f59e0b;
+            padding: 2px 6px;
+            font-size: 9px;
+            font-weight: 800;
+            text-transform: uppercase;
+        }
+
+        table thead th {
+            background-color: var(--win-sidebar);
+            border-bottom: 2px solid #666;
+            font-size: 10px;
+            text-transform: uppercase;
+            padding: 8px;
+            text-align: left;
+            position: sticky;
+            top: 0;
+            color: #000;
+        }
+
+        table tbody td {
+            padding: 8px;
+            border-bottom: 1px solid #ddd;
+            font-size: 12px;
+        }
+
+        table tbody tr.selected {
+            background-color: #3b82f6 !important;
+            color: white !important;
+        }
+
+        table tbody tr:hover:not(.selected) {
+            background-color: #e2e8f0;
+        }
+
+        #msg-box, #auth-box {
+            display: none;
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            z-index: 999;
+        }
